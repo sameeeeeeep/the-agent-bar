@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796247452595,
+  "checkedAt": 1796346499196,
   "topics": [
     {
       "id": "jevgrep",
@@ -14,7 +14,7 @@
         "publishedAt": 1790889702000,
         "note": "Jevgrep now supports Windows with Node.js 22 or newer. npm installation accepts Windows, credentials and cache use the Windows profile…"
       },
-      "checkedAt": 1796247452595
+      "checkedAt": 1796346499196
     },
     {
       "id": "skills-cli",
@@ -28,7 +28,7 @@
         "publishedAt": 1796187917000,
         "note": "test: isolate CLI test env with a passthrough allowlist (#2926)"
       },
-      "checkedAt": 1796247452595
+      "checkedAt": 1796346499196
     },
     {
       "id": "claude-code",
@@ -37,12 +37,12 @@
       "discussionPrompt": "Which change in this release would you test in an isolated project before adopting it, and what behavior should stay unchanged?",
       "sourceUrl": "https://github.com/anthropics/claude-code",
       "latest": {
-        "label": "v2.1.334",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-        "publishedAt": 1796163148000,
-        "note": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press…"
+        "label": "v2.1.336",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+        "publishedAt": 1796328971000,
+        "note": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise…"
       },
-      "checkedAt": 1796247452595
+      "checkedAt": 1796346499196
     }
   ],
   "failures": []
