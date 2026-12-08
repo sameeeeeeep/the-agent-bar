@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796631615564,
+  "checkedAt": 1796727516043,
   "topics": [
     {
       "id": "jevgrep",
@@ -45,5 +45,9 @@
       "checkedAt": 1796631615564
     }
   ],
-  "failures": []
+  "failures": [
+    "jevgrep",
+    "skills-cli",
+    "claude-code"
+  ]
 }
