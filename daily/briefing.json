@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1798528430850,
+  "checkedAt": 1798612575026,
   "topics": [
     {
       "id": "jevgrep",
@@ -14,7 +14,7 @@
         "publishedAt": 1790889702000,
         "note": "Jevgrep now supports Windows with Node.js 22 or newer. npm installation accepts Windows, credentials and cache use the Windows profile…"
       },
-      "checkedAt": 1798440238036
+      "checkedAt": 1798612575026
     },
     {
       "id": "skills-cli",
@@ -23,12 +23,12 @@
       "discussionPrompt": "What would you inspect before adopting a new skill, and which permissions should stay opt-in?",
       "sourceUrl": "https://github.com/vercel-labs/skills",
       "latest": {
-        "label": "v1.12.2",
-        "url": "https://github.com/vercel-labs/skills/releases/tag/v1.12.2",
-        "publishedAt": 1797926777000,
-        "note": "feat(install): support --copy when restoring from the lock (#3279)"
+        "label": "v1.13.1",
+        "url": "https://github.com/vercel-labs/skills/releases/tag/v1.13.1",
+        "publishedAt": 1798539266000,
+        "note": "fix(git): validate submodule gitlinks and UTF-8 config keys before recursing (#3426)"
       },
-      "checkedAt": 1798440238036
+      "checkedAt": 1798612575026
     },
     {
       "id": "claude-code",
@@ -42,12 +42,8 @@
         "publishedAt": 1798084501000,
         "note": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out…"
       },
-      "checkedAt": 1798440238036
+      "checkedAt": 1798612575026
     }
   ],
-  "failures": [
-    "jevgrep",
-    "skills-cli",
-    "claude-code"
-  ]
+  "failures": []
 }
